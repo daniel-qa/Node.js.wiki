@@ -42,3 +42,17 @@ curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 ```
 sudo apt-get install nodejs
 ```
+
+3.步驟三、檢查Node.js & NPM版本
+
+輸入以下指令檢查你安裝的版本/狀態，若安裝成功就會直接顯示出目前系統上的版本號。
+```
+node -v
+```
+顯示結果：v18.12.1  或  v19.3.0
+```
+npm -v
+```
+顯示結果：8.19.2
+
+以上，安裝/環境建制就大功告成啦！
