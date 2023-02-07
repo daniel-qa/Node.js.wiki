@@ -34,3 +34,11 @@ node -v
 sudo apt-get install curl
 curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
 ```
+成功新增Node.js PPA後，就可以執行下個步驟，安裝Node.js啦。
+
+2.步驟二、安裝Node.js至Ubuntu
+
+執行以下命令以開始安裝。
+```
+sudo apt-get install nodejs
+```
