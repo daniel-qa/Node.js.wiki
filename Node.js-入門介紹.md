@@ -24,3 +24,13 @@ Node.js 是一個高效能、易擴充的網站應用程式開發框架 (Web App
 ```
 node -v
 ```
+
+## 安裝最新版Node.js & NPM於Ubuntu 20.04 LTS(PPA安裝)
+
+1. 步驟一、新增Node.js PPA
+
+* 安裝LTS版本
+```
+sudo apt-get install curl
+curl -sL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+```
