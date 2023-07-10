@@ -15,7 +15,7 @@ npm install -g npm@9.7.2
 
 ```
 
-* npm（Node Package Manager）和nvm（Node Version Manager） 
+* **npm**（Node Package Manager）和 **nvm**（Node Version Manager） 
 
 npm（Node Package Manager）和nvm（Node Version Manager）是与 Node.js 相关的工具，但它们的功能和作用是不同的。
 
