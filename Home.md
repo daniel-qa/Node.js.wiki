@@ -12,12 +12,7 @@ npm v9.8.0 does not support Node.js v17.3.1.
 npm install -g npm@<version>
 
 npm install -g npm@9.7.2
---
 
-
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
 ```
 
 
