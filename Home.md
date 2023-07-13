@@ -1,7 +1,7 @@
 
 * [Node 與 NPM 的版本對應](https://nodejs.org/zh-cn/download/releases)
 
-* [建立基本 Node.js 程式]()
+* [建立基本 Node.js 程式](https://github.com/daniel-qa/Node.js/wiki/%E5%BB%BA%E7%AB%8B%E5%9F%BA%E6%9C%AC-Node.js-%E7%A8%8B%E5%BC%8F)
 
 * 版本使用
 
