@@ -4,7 +4,7 @@
 
 * [建立基本 Node.js 程式](https://github.com/daniel-qa/Node.js/wiki/%E5%BB%BA%E7%AB%8B%E5%9F%BA%E6%9C%AC-Node.js-%E7%A8%8B%E5%BC%8F)
 
-> * [初始化 node js app 環境]()
+> * [初始化 node js app 環境](https://github.com/daniel-qa/Node.js/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96-node-js-app-%E7%92%B0%E5%A2%83)
 
 * 版本使用
 
