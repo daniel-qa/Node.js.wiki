@@ -73,3 +73,8 @@ const argv = yargs(hideBin(process.argv))
 
 console.log(`Hello, ${argv.name}!`);
 ```
+在此示例中，我们使用Yargs添加了一个名为“name”的选项，该选项接受字符串类型的值，并且是必需的。要运行此命令，请在终端中键入以下命令：
+
+```
+node your-app.js --name John
+```
