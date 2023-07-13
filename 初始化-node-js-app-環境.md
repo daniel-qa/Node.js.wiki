@@ -78,3 +78,15 @@ console.log(`Hello, ${argv.name}!`);
 ```
 node your-app.js --name John
 ```
+
+### 5.发布应用程序 发布您的应用程序，以便其他人可以安装和使用它。
+
+您可以将其发布到 npm 或者将其打包为可执行文件并分发。
+
+要将应用程序发布到npm，请首先创建一个 npm 账户，然后使用以下命令将应用程序发布到 npm：
+```
+npm login
+npm publish
+```
+
+希望这些步骤可以帮助您构建一个基于Node.js的命令行应用程序
