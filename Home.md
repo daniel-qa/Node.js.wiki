@@ -4,6 +4,8 @@
 
 * [建立基本 Node.js 程式](https://github.com/daniel-qa/Node.js/wiki/%E5%BB%BA%E7%AB%8B%E5%9F%BA%E6%9C%AC-Node.js-%E7%A8%8B%E5%BC%8F)
 
+> * [初始化 node js app 環境]()
+
 * 版本使用
 
 **Node.js 專案使用的版本通常是由專案的根目錄下的 package.json 檔案來定義和管理的**。
