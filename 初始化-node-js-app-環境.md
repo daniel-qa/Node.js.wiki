@@ -25,3 +25,25 @@ npm install commander
 ```
 yarn add commander
 ```
+
+### 3.创建命令 使用命令行工具创建您的命令。
+
+这可以通过创建新的.js文件并在其中定义命令来完成。
+
+以下是一个使用Commander.js创建命令的示例代码：
+
+```
+#!/usr/bin/env node
+const { program } = require('commander');
+
+program
+  .version('0.1.0')
+  .command('hello')
+  .description('Say hello')
+  .action(() => {
+    console.log('Hello!');
+  });
+
+program.parse(process.argv);
+
+```
