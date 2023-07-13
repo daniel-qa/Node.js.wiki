@@ -1,6 +1,9 @@
+
+* 編寫 my.js 程式
+
 不管利用記事本或是會善用 IDE 做為開發的工具，建立一個 my.js 的檔案，輸入以下的語法
 
-my.js
+> my.js
 ```
 var http = require('http');http.createServer(function(req, res){  res.writeHead(200, { 'Content-Type': 'text/html' });  res.write('<h1> Hello Helen, this is Node.js </h1>');  res.end('Hello world');}).listen(3232);console.log("HTTP Server is listening at port 3232");
 ```
