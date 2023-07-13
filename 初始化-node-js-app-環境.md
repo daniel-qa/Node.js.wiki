@@ -14,7 +14,9 @@ yarn init
 
 ### 2. 安装命令行工具 使用 npm 或 yarn 安装一个命令行工具，例如 **Commander.js**或 **Yargs**。
 
-这些工具可用于创建命令行应用程序的命令和选项。您可以使用以下命令安装Commander.js：
+这些工具可用于创建命令行应用程序的命令和选项。
+
+您可以使用以下命令安装Commander.js：
 
 ```
 npm install commander
