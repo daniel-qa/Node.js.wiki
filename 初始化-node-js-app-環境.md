@@ -47,3 +47,29 @@ program
 program.parse(process.argv);
 
 ```
+
+在此示例中，我们使用Commander.js创建了一个名为“hello”的命令，该命令输出“Hello!”。要运行此命令，请在终端中键入以下命令：
+
+```
+node your-app.js hello
+```
+### 4.添加选项 您可以通过在命令中添加选项来增强您的应用程序。
+
+以下是一个使用Yargs添加选项的示例代码：
+
+```
+#!/usr/bin/env node
+const yargs = require('yargs/yargs')
+const { hideBin } = require('yargs/helpers')
+
+const argv = yargs(hideBin(process.argv))
+  .option('name', {
+    alias: 'n',
+    type: 'string',
+    description: 'Your name',
+    demandOption: true
+  })
+  .argv
+
+console.log(`Hello, ${argv.name}!`);
+```
