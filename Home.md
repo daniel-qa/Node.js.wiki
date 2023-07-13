@@ -34,9 +34,9 @@ npm install -g npm@9.7.2
 
 ```
 
-* **npm**（Node Package Manager）和 **nvm**（Node Version Manager） 
+* **npm 和 nvm **
 
-npm（Node Package Manager）和nvm（Node Version Manager）是与 Node.js 相关的工具，但它们的功能和作用是不同的。
+**npm（Node Package Manager）和nvm（Node Version Manager）是与 Node.js 相关的工具，它们的功能和作用是不同的**。
 
 npm：npm 是 Node.js 默认的软件包管理器。它允许开发者在项目中安装、管理和分享代码包（也称为模块）。通过 npm，您可以轻松地从 npm 仓库安装第三方模块，并管理项目的依赖关系。npm 还提供了一些命令，例如运行脚本、发布自己的模块等。npm 是 Node.js 生态系统中非常重要的组成部分，它是大多数 Node.js 开发者的首选软件包管理工具。
 
