@@ -22,10 +22,9 @@
 
   使用 **npm install -g npm 命令更新 npm 到最新版本**，然后再尝试安装包。
 
-使用镜像源：如果你的网络环境有限制或存在访问问题，可以尝试使用其他镜像源来安装包。
-```
+* 使用镜像源：如果你的网络环境有限制或存在访问问题，可以尝试使用其他镜像源来安装包。
 
-* 例如，使用 **npm install --registry=https://registry.npm.taobao.org** 命令来使用淘宝镜像源。
+  例如，使用 **npm install --registry=https://registry.npm.taobao.org** 命令来使用淘宝镜像源。
 
 ```
 如果问题仍然存在，可能是由于包的问题或其他特定情况导致的。
