@@ -1,3 +1,19 @@
+*設定 npm 使用代理伺服器
+
+輸入兩行指令即可設定完畢：
+```
+npm config set https-proxy http://10.0.0.1:8080
+npm config set proxy http://10.0.0.1:8080
+npm config set strict-ssl false
+```
+* 取消設定 Proxy 的方法：
+```
+npm config delete https-proxy
+npm config delete proxy
+npm config delete strict-ssl
+```
+***
+
 https://shazi.info/npm-%E8%A8%AD%E5%AE%9A-proxy-%E7%9A%84%E6%96%B9%E5%BC%8F/
 
 
