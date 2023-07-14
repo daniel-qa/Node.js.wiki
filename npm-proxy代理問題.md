@@ -16,7 +16,7 @@
 
 * 清理 npm 缓存：
   
- 运行 **npm cache clean --force 命令清理 npm 缓存**，然后再次尝试安装包。
+  运行 **npm cache clean --force 命令清理 npm 缓存**，然后再次尝试安装包。
 
 * 更新 npm 版本：
 
