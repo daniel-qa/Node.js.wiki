@@ -37,17 +37,10 @@ nvm use <version>
 
 ***
 
-* **安裝 node.js**
+**npm (Node Package Manager)**
 
-安装非常简单。请以root或者具有sudo权限的用户运行命令sudo apt install nodejs build-essential -y。
+**nvm (Node Version Manager):**
 
-最后运行命令nodejs --version打印Node.JS的版本，验证Node.JS的安装是否成功。
-
-```
-sudo apt update
-sudo apt install nodejs build-essential -y
-nodejs --version
-```
 
 * 何謂 Node.js
 
