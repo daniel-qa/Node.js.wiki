@@ -1,3 +1,42 @@
+* 使用 nvm 來管理 nodejs
+
+在 Ubuntu 22.04 上安装 NVM（Node Version Manager）非常简单，只需要遵循以下步骤：
+
+打开终端（Terminal），运行以下命令来下载和安装 NVM：
+```
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+```
+这将从 NVM 的 GitHub 存储库中下载 NVM 安装脚本，并将其运行在你的系统上。
+
+安装完成后，重新打开终端窗口，运行以下命令来验证 NVM 是否已经正确安装：
+```
+nvm --version
+```
+如果你看到了 NVM 的版本号，那么说明 NVM 已经成功安装了。
+
+现在你可以使用 NVM 安装和管理 Node.js 版本了。运行以下命令来安装最新版本的 Node.js：
+
+```
+nvm install node
+```
+如果你想安装一个特定版本的 Node.js，请将 "node" 替换为该版本的版本号。例如，要安装 Node.js 14.17.6，可以运行以下命令：
+```
+nvm install 14.17.6
+```
+安装完成后，你可以使用以下命令来查看系统中已安装的所有 Node.js 版本：
+```
+nvm ls
+```
+如果你想切换到另一个 Node.js 版本，请运行以下命令：
+
+```
+nvm use <version>
+```
+将 "" 替换为你想使用的 Node.js 版本号。
+
+
+***
+
 * **安裝 node.js**
 
 安装非常简单。请以root或者具有sudo权限的用户运行命令sudo apt install nodejs build-essential -y。
