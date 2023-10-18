@@ -1,3 +1,15 @@
+* **安裝 node.js**
+
+安装非常简单。请以root或者具有sudo权限的用户运行命令sudo apt install nodejs build-essential -y。
+
+最后运行命令nodejs --version打印Node.JS的版本，验证Node.JS的安装是否成功。
+
+```
+sudo apt update
+sudo apt install nodejs build-essential -y
+nodejs --version
+```
+
 * 何謂 Node.js
 
 Node.js 是以 **JavaScript 語言為基礎**，是一個開放的原始碼 (Open Source) 的**應用程式框架 (Application Framework)**。
