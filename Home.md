@@ -3,9 +3,9 @@
 安装 nvm
 
 在终端中输入以下命令安装 nvm：
-
+```
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
-
+```
 
 > 国内的用户如果网络对GitHub不友好，无法下载安装，可以使用这个
 
