@@ -58,6 +58,8 @@ npm install -g npm@<version>
 
 npm install -g npm@9.7.2
 
+npm -g install npm@8.19.3
+
 ```
 
 * **npm 和 nvm**
