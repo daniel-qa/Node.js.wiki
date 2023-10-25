@@ -1,3 +1,21 @@
+* 安裝 nvm
+
+安装 nvm
+
+在终端中输入以下命令安装 nvm：
+
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
+
+# 国内的用户如果网络对GitHub不友好，无法下载安装，可以使用这个
+
+# curl -o- https://raw.fastgit.org/nvm-sh/nvm/v0.38.0/install.sh | bash
+
+安装完成后，您需要重新启动终端或输入以下命令使 nvm 生效：
+
+source ~/.bashrc
+
+
+
 * [npm proxy代理問題](https://github.com/daniel-qa/Node.js/wiki/npm-proxy%E4%BB%A3%E7%90%86%E5%95%8F%E9%A1%8C)
 
 * [版本衝突問題處理](https://github.com/daniel-qa/Node.js/wiki/%E7%89%88%E6%9C%AC%E8%A1%9D%E7%AA%81%E5%95%8F%E9%A1%8C%E8%99%95%E7%90%86)
