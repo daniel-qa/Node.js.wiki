@@ -6,9 +6,10 @@
 
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.38.0/install.sh | bash
 
-# 国内的用户如果网络对GitHub不友好，无法下载安装，可以使用这个
 
-# curl -o- https://raw.fastgit.org/nvm-sh/nvm/v0.38.0/install.sh | bash
+> 国内的用户如果网络对GitHub不友好，无法下载安装，可以使用这个
+
+> curl -o- https://raw.fastgit.org/nvm-sh/nvm/v0.38.0/install.sh | bash
 
 安装完成后，您需要重新启动终端或输入以下命令使 nvm 生效：
 
