@@ -82,3 +82,14 @@ nvm 是 Node.js 版本管理器，用于安装和切换不同版本的 Node.js�
 
 
 * [Node.js 入門介紹](https://github.com/daniel-qa/Node.js/wiki/Node.js-%E5%85%A5%E9%96%80%E4%BB%8B%E7%B4%B9)
+
+***
+
+### 自定義啟動指令
+
+npm run serve
+
+```
+npm start 是預設的啟動命令，當你運行 npm start 時，它會尋找應用程序的預設啟動腳本。
+npm run serve 則是一個自定義的命令，通常用於特定的開發流程或者特定的應用程序配
+```
