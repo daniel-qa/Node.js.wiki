@@ -1,7 +1,7 @@
 # VSCode Debug
 
 
-* [How to debug vue.js with vscode](https://www.youtube.com/watch?v=EOcBhTG4XEQ&ab_channel=CodewithJV)
+* [How to Debug a Vue App in Chrome](https://www.youtube.com/watch?v=7kWvjoubDp0&ab_channel=SuboptimalEngineer)
 
 
 main.js 開始
