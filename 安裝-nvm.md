@@ -1,3 +1,13 @@
+
+* 查看 vue 版本
+```
+npm list vue
+```
+或在 package.json 中找到 vue 版本資訊
+
+
+***
+
 # 安裝 nvm
 
 安装 nvm
