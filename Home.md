@@ -1,4 +1,4 @@
-* 安裝 nvm
+* [安裝 nvm](https://github.com/daniel-qa/Node.js/wiki/%E5%AE%89%E8%A3%9D-nvm)
 
 安装 nvm
 
