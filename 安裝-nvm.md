@@ -77,3 +77,7 @@ npm 是 Node.js 的软件包管理器，用于安装、管理和分享代码包�
 nvm 是 Node.js 版本管理器，用于安装和切换不同版本的 Node.js。
 ```
 请注意，**npm 和 nvm 是独立的工具，它们可以一起使用，但并不互相依赖**。您可以使用 npm，而无需安装或使用 nvm。相反，如果您使用 nvm 管理 Node.js 版本，那么 npm 将随着每个 Node.js 版本的安装而自动包含在内。
+
+
+
+* [Node.js 入門介紹](https://github.com/daniel-qa/Node.js/wiki/Node.js-%E5%85%A5%E9%96%80%E4%BB%8B%E7%B4%B9)
