@@ -1,6 +1,6 @@
 * [安裝 nvm](https://github.com/daniel-qa/Node.js/wiki/%E5%AE%89%E8%A3%9D-nvm)
 
-* [數據存取]()
+* [數據存取](https://github.com/daniel-qa/Node.js/wiki/%E6%95%B8%E6%93%9A%E5%AD%98%E5%8F%96)
 
 * [vue 介紹和架構](https://github.com/daniel-qa/Node.js/wiki/vue-%E4%BB%8B%E7%B4%B9%E5%92%8C%E6%9E%B6%E6%A7%8B)
 
