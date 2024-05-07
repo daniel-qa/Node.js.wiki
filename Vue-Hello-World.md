@@ -3,6 +3,9 @@
 
 https://code.visualstudio.com/docs/nodejs/nodejs-tutorial
 
+# Debugging
+
+https://code.visualstudio.com/docs/editor/debugging
 
 # Vue Hello World
 
