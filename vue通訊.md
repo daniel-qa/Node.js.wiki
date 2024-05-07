@@ -2,20 +2,57 @@
 
 使用API进行网站间通信是一种常见的方法，尤其是在前后端分离的应用程序中。下面是在Vue.js中使用API进行通信的基本步骤：
 
-- **创建API端点**：
+1. **创建API端点**：
 
 如果你控制网站的后端，你需要创建一个API端点来处理前端发送的请求，并返回相应的数据。这可以是一个 **RESTful API** 或 **GraphQL API**等。
 
-- **在Vue.js应用程序中发送请求**：
+2. **在Vue.js应用程序中发送请求**：
 
 在Vue.js应用程序中，你可以使用内置的 **fetch API** 或像 **Axios** 这样的第三方库来发送HTTP请求到你的API端点。
 
 例如，使用 Axios 发送GET请求的示例：
 
+```
+import axios from 'axios';
 
+// 发送GET请求
+axios.get('https://api.example.com/data')
+  .then(response => {
+    console.log(response.data);
+  })
+  .catch(error => {
+    console.error('Error fetching data:', error);
+  });
+```
+
+这将向 https://api.example.com/data 发送一个GET请求，并在收到响应时打印数据到控制台。
+
+3. **处理响应**：
+
+在接收到API响应后，你可以在Vue.js应用程序中处理数据。你可以将数据存储在组件的数据属性中，或者在页面上渲染数据。例如，将数据存储在Vue组件的数据属性中：
+
+```
+export default {
+  data() {
+    return {
+      responseData: null
+    };
+  },
+  mounted() {
+    axios.get('https://api.example.com/data')
+      .then(response => {
+        this.responseData = response.data;
+      })
+      .catch(error => {
+        console.error('Error fetching data:', error);
+      });
+  }
+};
+```
 
 
 ***
+# 常見方法
 
 在Vue.js中，可以使用不同的方法进行网站间的通信，主要取决于这两个网站之间的关系和需求。以下是一些常见的方法：
 
