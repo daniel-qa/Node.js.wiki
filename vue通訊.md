@@ -67,6 +67,40 @@ axios.get('https://api.example.com/data', {
 
 
 ***
+
+* EX:
+
+```
+
+http response 拦截器
+axios.interceptors.response.use(
+  response => {
+    if (response.data.errCode == 2) {
+      router.push({
+        path: "/login",
+        querry: { redirect: router.currentRoute.fullPath }//从哪个页面跳转
+      })
+    }
+    return response;
+  },
+  error => {
+    if (401 === error.response.status) {
+      // localStorage.clear();
+      window.location.href = window.location.origin;
+      //alert("登录状态已过期！请重新登录！");
+    } else if (500 === error.response.status) {
+      //alert("服务器错误！");
+    } else {
+      return Promise.reject(error);
+    }
+  }
+)
+
+```
+
+
+
+***
 # 常見方法
 
 在Vue.js中，可以使用不同的方法进行网站间的通信，主要取决于这两个网站之间的关系和需求。以下是一些常见的方法：
