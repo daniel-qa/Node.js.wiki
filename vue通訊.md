@@ -49,6 +49,18 @@ export default {
   }
 };
 ```
+然后，在模板中使用 responseData 来渲染数据。
+
+4. 可选：处理身份验证：
+如果你的API需要身份验证，你可能需要在请求中包含身份验证标头或使用认证令牌。例如，在Axios中设置身份验证标头的方法：
+```
+axios.get('https://api.example.com/data', {
+  headers: {
+    'Authorization': 'Bearer YOUR_AUTH_TOKEN'
+  }
+});
+```
+
 
 
 ***
