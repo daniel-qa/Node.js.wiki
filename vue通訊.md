@@ -10,7 +10,7 @@
 - 消息传递：
 
 可以使用浏览器提供的原生API，如window.postMessage()，在两个网站之间发送消息。这种方法需要在两个网站中编写相应的JavaScript代码来监听和处理消息。
-使用WebSocket：
+使用 **WebSocket**：
 
 - WebSocket提供了双向通信的能力，可以在两个网站之间实时传输数据。你可以在Vue.js应用中使用WebSocket库（如Socket.io）来实现这种通信方式。
 
