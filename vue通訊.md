@@ -60,7 +60,7 @@ axios.get('https://api.example.com/data', {
   }
 });
 ```
-
+请确保在生产环境中保护好认证令牌，以防止恶意访问。
 
 
 ***
