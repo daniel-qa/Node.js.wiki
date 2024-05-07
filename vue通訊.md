@@ -95,7 +95,6 @@ axios.interceptors.response.use(
     }
   }
 )
-
 ```
 
 
