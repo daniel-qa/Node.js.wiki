@@ -71,7 +71,6 @@ axios.get('https://api.example.com/data', {
 * EX:
 
 ```
-
 http response 拦截器
 axios.interceptors.response.use(
   response => {
