@@ -10,7 +10,7 @@
 
 * [vue通訊](https://github.com/daniel-qa/Node.js/wiki/vue%E9%80%9A%E8%A8%8A)
 
-* [js 變數設定]()
+* [js 變數設定](https://github.com/daniel-qa/Node.js/wiki/js-%E8%AE%8A%E6%95%B8%E8%A8%AD%E5%AE%9A)
 
 ***
 
