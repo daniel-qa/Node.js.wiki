@@ -10,6 +10,8 @@
 
 * [vue通訊](https://github.com/daniel-qa/Node.js/wiki/vue%E9%80%9A%E8%A8%8A)
 
+* [js 變數設定]()
+
 ***
 
 ### 自定義啟動指令
