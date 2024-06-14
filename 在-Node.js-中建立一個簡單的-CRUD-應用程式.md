@@ -32,3 +32,14 @@ simple-crud-app
 ├── app.js
 └── config.js
 ```
+
+## 步驟 4：設定 MongoDB 連接
+
+建立config.js用於儲存 MongoDB 連接字串：
+
+```
+// config.js
+module.exports = {
+    mongoURI: 'your_mongodb_connection_string_here'
+};
+```
