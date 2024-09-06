@@ -11,6 +11,13 @@ npm list vue
 nvm ls-remote
 ```
 
+* 安裝 node 版本
+
+```
+nvm use 18.16.0
+```
+要打完整版號，不然會有問題
+
 ***
 
 # 安裝 nvm
