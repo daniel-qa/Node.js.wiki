@@ -5,6 +5,11 @@ npm list vue
 ```
 或在 package.json 中找到 vue 版本資訊
 
+* 列出所有可用的 Node.js 版本（包括远程版本）
+
+```
+nvm ls-remote
+```
 
 ***
 
