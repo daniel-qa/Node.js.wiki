@@ -34,6 +34,7 @@ vm ls ，前面要有星號，才是正確的
 它会扫描 package-lock.json 或 npm-shrinkwrap.json 文件中的依赖关系。
 尝试将重复的依赖提升到更高的层级（通常是 node_modules 的顶层），从而减少重复的包。
 ```
+npm dedupe 只影响 node_modules 的文件结构，对生产环境没有直接影响
 
 ***
 
