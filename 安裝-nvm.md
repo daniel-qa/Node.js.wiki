@@ -26,7 +26,11 @@ vm ls ，前面要有星號，才是正確的
   * 18.16.0 (Currently using 64-bit executable)
 ```
 
+* npm dedupe
 
+```
+通过移除重复的依赖包，减少磁盘占用，并优化依赖树的结构。
+```
 
 ***
 
