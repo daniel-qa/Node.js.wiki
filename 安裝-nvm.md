@@ -36,6 +36,8 @@ vm ls ，前面要有星號，才是正確的
 ```
 npm dedupe 只影响 node_modules 的文件结构，对生产环境没有直接影响
 
+它不会修改 package.json，但可能会更新 package-lock.json。
+
 ***
 
 # 安裝 nvm
