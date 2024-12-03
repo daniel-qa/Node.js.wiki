@@ -26,7 +26,7 @@ vm ls ，前面要有星號，才是正確的
   * 18.16.0 (Currently using 64-bit executable)
 ```
 
-* npm cache clean --force
+* **npm cache clean --force**
 ```
 用于清理 npm 的缓存。它会移除本地存储的所有缓存数据，确保缓存不会导致安装依赖时出现问题。
 ```
