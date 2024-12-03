@@ -38,6 +38,14 @@ npm dedupe 只影响 node_modules 的文件结构，对生产环境没有直接�
 
 它不会修改 package.json，但可能会更新 package-lock.json。
 
+* npm uninstall
+
+```
+npm uninstall vue-pdf
+
+npm install pdfjs-dist@2.10.377
+```
+
 ***
 
 # 安裝 nvm
