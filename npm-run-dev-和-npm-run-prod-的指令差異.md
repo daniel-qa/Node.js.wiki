@@ -30,3 +30,5 @@ Tree shaking 是一個用來移除未使用代碼的過程，通常發生在生�
 }
 ```
 如果你有使用如 Vue、React 這類框架，並且遵循這些最佳實踐，Webpack 會根據你的代碼自動進行 Tree shaking。
+
+**P.S  在生產模式下，Webpack 會移除未使用的代碼 (Tree Shaking)。如果某些變數、方法沒有被明確引用，可能會被誤刪。**
