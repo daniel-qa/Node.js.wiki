@@ -12,9 +12,13 @@ Tree shaking 是一個用來移除未使用代碼的過程，通常發生在生�
 
 要確保這個過程順利進行，你可以檢查以下幾點：
 
-* **使用 ES6 模塊**：Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你的代碼中使用的是這些語法，**而不是 require 或 module.exports。**
+### 使用 ES6 模塊：
 
-* **設定 mode**: 'production'：Webpack 在生產模式下會自動啟用一些優化，例如壓縮代碼、去除未使用代碼等，這樣 Tree shaking 就會自動生效。
+Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你的代碼中使用的是這些語法，**而不是 require 或 module.exports。**
+
+### 設定 mode:
+
+ 'production'：Webpack 在生產模式下會自動啟用一些優化，例如壓縮代碼、去除未使用代碼等，這樣 Tree shaking 就會自動生效。
 
 ### 確認 sideEffects 設定：
 
