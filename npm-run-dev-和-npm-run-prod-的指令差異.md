@@ -35,6 +35,47 @@ Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你�
 ```
 如果你有使用如 Vue、React 這類框架，並且遵循這些最佳實踐，Webpack 會根據你的代碼自動進行 Tree shaking。
 
+
+***
+
+## sideEffects 的三種情境設置
+
+### 1 設定 sideEffects 為 false
+
+如果你確定專案中沒有副作用的檔案（例如純函數庫），可以將 sideEffects 設為 false。這樣 Webpack 會移除未使用的代碼，有助於減少最終打包檔案的大小。
+
+```
+{
+  "sideEffects": false
+}
+```
+
+### 2. 列出有副作用的檔案
+
+如果某些檔案（例如 CSS、全局變數等）確實有副作用，你可以明確列出這些檔案或類型，這樣 Webpack 就不會將它們移除。
+
+```
+{
+  "sideEffects": [
+    "*.css",
+    "*.scss",
+    "*.sass"
+  ]
+}
+```
+
+### 3. 設定 sideEffects 為 true
+
+為了保險起見，可以**將 sideEffects 設為 true，這樣 Webpack 會保留所有檔案，避免錯誤地移除任何副作用的代碼**。
+
+```
+{
+  "sideEffects": true
+}
+```
+
+***
+
 **P.S  在生產模式下，Webpack 會移除未使用的代碼 (Tree Shaking)。如果某些變數、方法沒有被明確引用，可能會被誤刪。**
 
 
