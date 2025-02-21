@@ -78,6 +78,30 @@ Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你�
 }
 ```
 
+* 設定範例
+
+通常放在 package.json 最下面
+
+```
+...
+},
+  "dependencies": {
+    "d3": "^7.8.5",
+    "docx": "^7.8.2",
+    "echarts-wordcloud": "^1.1.3",
+    "file-saver": "^2.0.5",
+    "js-base64": "^3.7.2",
+    "laravel-echo": "^1.10.0",
+    "qrcode.vue": "^1.7.0",
+    "socket.io-client": "^4.1.1",
+    "vue-clickaway": "^2.2.2",
+    "vue-infinite-scroll": "^2.0.2",
+    "xlsx": "^0.18.5"
+  },
+  "sideEffects": true
+}
+```
+
 ***
 
 **P.S  在生產模式下，Webpack 會移除未使用的代碼 (Tree Shaking)。如果某些變數、方法沒有被明確引用，可能會被誤刪。**
