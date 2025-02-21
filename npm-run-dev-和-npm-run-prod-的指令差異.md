@@ -1,5 +1,11 @@
 # npm run dev 和 npm run prod 的指令差異
 
+* node_module 移除重裝
+
+* npm run prod 指令的 NODE_ENV 的差異
+
+***
+
 package.json，會定義 dev 和 prod 的指令參數
 
 例如:
