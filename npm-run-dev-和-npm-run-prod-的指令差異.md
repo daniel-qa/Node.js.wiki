@@ -1,5 +1,27 @@
 # npm run dev 和 npm run prod 的指令差異
 
+package.json，會定義 dev 和 prod 的指令參數
+
+例如:
+```
+{
+    "private": true,
+    "scripts": {
+        "dev": "npm run development",
+        "development": "NODE_ENV=development node_modules/webpack/bin/webpack.js --progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js",
+        "watch": "NODE_ENV=development node_modules/webpack/bin/webpack.js --watch --progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js",
+        "watch-poll": "npm run watch -- --watch-poll",
+        "hot": "NODE_ENV=development node_modules/webpack-dev-server/bin/webpack-dev-server.js --inline --hot --config=node_modules/laravel-mix/setup/webpack.config.js",
+        "prod": "npm run production",
+        "production": "NODE_ENV=production node_modules/webpack/bin/webpack.js --no-progress --hide-modules --config=node_modules/laravel-mix/setup/webpack.config.js",
+        "test": "jest --setupFiles dotenv/config",
+        "dev:test": "npm run test && npm run dev",
+        "prod:test": "npm run test && npm run prod"
+    },
+```
+
+***
+
 **npm run prod（這通常是針對生產環境的構建指令），Webpack 會進行 tree shaking**
 
 前提是你已經正確設定了你的構建配置。
