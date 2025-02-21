@@ -40,13 +40,15 @@ Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你�
 
 ## sideEffects 的三種情境設置
 
-### 1 設定 sideEffects 為 true
+### 1 設定 sideEffects 為 false
 
-如果你確定專案中沒有副作用的檔案（例如純函數庫），可以將 sideEffects 設為 true。這樣 **Webpack 會移除未使用的代碼，有助於減少最終打包檔案的大小**。
+沒有副作用，可以放心刪除死碼。
+
+如果你確定專案中沒有副作用的檔案（例如純函數庫），可以將 sideEffects 設為 false。這樣 **Webpack 會移除未使用的代碼，有助於減少最終打包檔案的大小**。
 
 ```
 {
-  "sideEffects": true
+  "sideEffects": false
 }
 ```
 
@@ -64,13 +66,15 @@ Tree shaking 通常基於 ES6 的 import 和 export 來進行，因此確保你�
 }
 ```
 
-### 3. 設定 sideEffects 為 false
+### 3. 設定 sideEffects 為 true
+
+有副作用，不進行Tree Shaking，不刪除死碼。
 
 為了保險起見，可以**將 sideEffects 設為 true，這樣 Webpack 會保留所有檔案，避免錯誤地移除任何副作用的代碼**。
 
 ```
 {
-  "sideEffects": false
+  "sideEffects": true
 }
 ```
 
