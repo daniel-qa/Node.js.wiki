@@ -1,9 +1,9 @@
 # 環境部署，需不要需執行 npm install
 
 
-composer install 是 PHP 生態系的包管理工具，安裝的是 PHP 後端的依賴包，通常用於 Laravel、Symfony 等框架的後端開發。
+* **composer install 是 PHP 生態系的包管理工具，安裝的是 PHP 後端的依賴包，通常用於 Laravel、Symfony 等框架的後端開發。**
 
-npm install 是 Node.js 生態系的包管理工具，安裝的是前端的依賴包，常見於 Vue、React 等前端框架的開發。
+* **npm install 是 Node.js 生態系的包管理工具，安裝的是前端的依賴包，常見於 Vue、React 等前端框架的開發。**
 
 如果你的專案是 Vue 3，npm install 會安裝如 vue、element-plus、axios 等前端模組；而如果後端有 PHP 服務，composer install 則安裝如 laravel/framework、guzzlehttp/guzzle 等後端套件。
 
