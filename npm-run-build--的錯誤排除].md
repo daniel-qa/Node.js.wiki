@@ -1,6 +1,13 @@
 # npm run build  的錯誤排除
 
-當執行 npm run build 出現錯誤時，可以透過以下方式來排除問題 🔍：
+* **如果是團隊裡有人更新套件造成的話**
+
+```
+最穩妥的做法就是直接還原最後一次 build 成功的 package.json 和 package-lock.json。
+```
+
+
+**當執行 npm run build 出現錯誤時，可以透過以下方式來排除問題 🔍：**
 
 ## 1. 🔥 清除快取 (常見萬用解法)
 
